@@ -21,7 +21,6 @@ RICE: 3 cups cold day-old rice.
 VARIATIONS: (1) Prawn & chilli: 150 g prawns + 1 tsp chilli flakes. (2) Kimchi melt: 100 g kimchi for the peas, cheddar on top.
 
 TIPS: (1) Cold day-old rice only - warm rice clumps. (2) Leave the crust alone - that is the smoky wok hei. (3) Sauce on the hot wok edge, never the rice, so it caramelises, not soaks.
-
 `;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
